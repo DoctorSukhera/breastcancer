@@ -1,3 +1,11 @@
+# Prioritizing Age-Associated Genes in Breast Cancer Through Cross-Cohort Replication and Tumour Composition Analysis
+
+**Current R2 materials:** [verified results, final figures and reproducibility files](revision_2/README.md). The R2 folder distinguishes the original discovery analysis from the public reconstruction and the separate constructed workflow benchmark.
+
+The content below documents the **historical archive**. Its original titles, figures and enrichment descriptions do not represent the current R2 materials. The [historical benchmark commit](https://github.com/DoctorSukhera/breastcancer/tree/4789c28769ee02dcc68ca2c55a89505f184adc7e) is preserved.
+
+---
+
 # Breast cancer molecular prioritization and bounded computational workflow governance
 
 
