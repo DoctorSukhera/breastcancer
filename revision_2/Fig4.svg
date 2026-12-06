@@ -1,0 +1,770 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="493.228346pt" height="284.428346pt" viewBox="0 0 493.228346 284.428346" version="1.1">
+ <title>Figure 4. Workflow performance in the constructed 760-scenario benchmark</title>
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:title>Figure 4. Workflow performance in the constructed 760-scenario benchmark</dc:title>
+    <dc:date>2026-12-05T11:11:20.879824</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 284.428346  L 493.228346 284.428346  L 493.228346 0  L 0 0  z " style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 10.275591 82.204724  L 108.92126 82.204724  L 108.92126 97.823622  L 10.275591 97.823622  z " clip-path="url(#p8572bf8c2a)" style="fill: #e8eff5"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 10.275591 97.823622  L 108.92126 97.823622  L 108.92126 113.44252  L 10.275591 113.44252  z " clip-path="url(#p8572bf8c2a)" style="fill: #e8eff5"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 9.04252 226.062992  L 240.859843 226.062992  L 240.859843 246.20315  L 9.04252 246.20315  z " clip-path="url(#p8572bf8c2a)" style="fill: #e8eff5"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 114.264567 35.348031  L 175.096063 35.348031  L 175.096063 50.966929  L 114.264567 50.966929  z " clip-path="url(#p8572bf8c2a)" style="fill: #cfdfe3; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 175.096063 35.348031  L 235.927559 35.348031  L 235.927559 50.966929  L 175.096063 50.966929  z " clip-path="url(#p8572bf8c2a)" style="fill: #eaf0f5; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 235.927559 35.348031  L 296.759055 35.348031  L 296.759055 50.966929  L 235.927559 50.966929  z " clip-path="url(#p8572bf8c2a)" style="fill: #2f6b69; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 296.759055 35.348031  L 357.590551 35.348031  L 357.590551 50.966929  L 296.759055 50.966929  z " clip-path="url(#p8572bf8c2a)" style="fill: #9fbfc1; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 357.590551 35.348031  L 418.422047 35.348031  L 418.422047 50.966929  L 357.590551 50.966929  z " clip-path="url(#p8572bf8c2a)" style="fill: #306c6a; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 418.422047 35.348031  L 479.253543 35.348031  L 479.253543 50.966929  L 418.422047 50.966929  z " clip-path="url(#p8572bf8c2a)" style="fill: #498083; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 114.264567 50.966929  L 175.096063 50.966929  L 175.096063 66.585827  L 114.264567 66.585827  z " clip-path="url(#p8572bf8c2a)" style="fill: #97b9bc; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 175.096063 50.966929  L 235.927559 50.966929  L 235.927559 66.585827  L 175.096063 66.585827  z " clip-path="url(#p8572bf8c2a)" style="fill: #5a8d8f; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 235.927559 50.966929  L 296.759055 50.966929  L 296.759055 66.585827  L 235.927559 66.585827  z " clip-path="url(#p8572bf8c2a)" style="fill: #2f6b69; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 296.759055 50.966929  L 357.590551 50.966929  L 357.590551 66.585827  L 296.759055 66.585827  z " clip-path="url(#p8572bf8c2a)" style="fill: #437c7e; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 357.590551 50.966929  L 418.422047 50.966929  L 418.422047 66.585827  L 357.590551 66.585827  z " clip-path="url(#p8572bf8c2a)" style="fill: #306c6a; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 418.422047 50.966929  L 479.253543 50.966929  L 479.253543 66.585827  L 418.422047 66.585827  z " clip-path="url(#p8572bf8c2a)" style="fill: #347070; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 114.264567 66.585827  L 175.096063 66.585827  L 175.096063 82.204724  L 114.264567 82.204724  z " clip-path="url(#p8572bf8c2a)" style="fill: #498083; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 175.096063 66.585827  L 235.927559 66.585827  L 235.927559 82.204724  L 175.096063 82.204724  z " clip-path="url(#p8572bf8c2a)" style="fill: #5a8d8f; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 235.927559 66.585827  L 296.759055 66.585827  L 296.759055 82.204724  L 235.927559 82.204724  z " clip-path="url(#p8572bf8c2a)" style="fill: #2f6b69; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 296.759055 66.585827  L 357.590551 66.585827  L 357.590551 82.204724  L 296.759055 82.204724  z " clip-path="url(#p8572bf8c2a)" style="fill: #316d6c; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 357.590551 66.585827  L 418.422047 66.585827  L 418.422047 82.204724  L 357.590551 82.204724  z " clip-path="url(#p8572bf8c2a)" style="fill: #306c6a; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_22">
+    <path d="M 418.422047 66.585827  L 479.253543 66.585827  L 479.253543 82.204724  L 418.422047 82.204724  z " clip-path="url(#p8572bf8c2a)" style="fill: #326e6c; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_23">
+    <path d="M 114.264567 82.204724  L 175.096063 82.204724  L 175.096063 97.823622  L 114.264567 97.823622  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_24">
+    <path d="M 175.096063 82.204724  L 235.927559 82.204724  L 235.927559 97.823622  L 175.096063 97.823622  z " clip-path="url(#p8572bf8c2a)" style="fill: #347070; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_25">
+    <path d="M 235.927559 82.204724  L 296.759055 82.204724  L 296.759055 97.823622  L 235.927559 97.823622  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_26">
+    <path d="M 296.759055 82.204724  L 357.590551 82.204724  L 357.590551 97.823622  L 296.759055 97.823622  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_27">
+    <path d="M 357.590551 82.204724  L 418.422047 82.204724  L 418.422047 97.823622  L 357.590551 97.823622  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_28">
+    <path d="M 418.422047 82.204724  L 479.253543 82.204724  L 479.253543 97.823622  L 418.422047 97.823622  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_29">
+    <path d="M 114.264567 97.823622  L 175.096063 97.823622  L 175.096063 113.44252  L 114.264567 113.44252  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_30">
+    <path d="M 175.096063 97.823622  L 235.927559 97.823622  L 235.927559 113.44252  L 175.096063 113.44252  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_31">
+    <path d="M 235.927559 97.823622  L 296.759055 97.823622  L 296.759055 113.44252  L 235.927559 113.44252  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_32">
+    <path d="M 296.759055 97.823622  L 357.590551 97.823622  L 357.590551 113.44252  L 296.759055 113.44252  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_33">
+    <path d="M 357.590551 97.823622  L 418.422047 97.823622  L 418.422047 113.44252  L 357.590551 113.44252  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_34">
+    <path d="M 418.422047 97.823622  L 479.253543 97.823622  L 479.253543 113.44252  L 418.422047 113.44252  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 72.751181 154.133858  L 72.751181 250.724409  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #aebfc4; stroke-width: 0.67; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 111.435757 154.133858  L 111.435757 250.724409  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #dfe7e9; stroke-width: 0.43; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 150.120333 154.133858  L 150.120333 250.724409  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #dfe7e9; stroke-width: 0.43; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 188.80491 154.133858  L 188.80491 250.724409  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #dfe7e9; stroke-width: 0.43; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 227.489486 154.133858  L 227.489486 250.724409  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #dfe7e9; stroke-width: 0.43; stroke-linecap: round"/>
+   </g>
+   <g id="patch_35">
+    <path d="M 337.450394 154.133858  L 365.811024 154.133858  L 365.811024 165.231496  L 337.450394 165.231496  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_36">
+    <path d="M 365.811024 154.133858  L 394.171654 154.133858  L 394.171654 165.231496  L 365.811024 165.231496  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_37">
+    <path d="M 394.171654 154.133858  L 422.532283 154.133858  L 422.532283 165.231496  L 394.171654 165.231496  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_38">
+    <path d="M 422.532283 154.133858  L 450.892913 154.133858  L 450.892913 165.231496  L 422.532283 165.231496  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_39">
+    <path d="M 450.892913 154.133858  L 479.253543 154.133858  L 479.253543 165.231496  L 450.892913 165.231496  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_40">
+    <path d="M 337.450394 165.231496  L 365.811024 165.231496  L 365.811024 176.329134  L 337.450394 176.329134  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_41">
+    <path d="M 365.811024 165.231496  L 394.171654 165.231496  L 394.171654 176.329134  L 365.811024 176.329134  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_42">
+    <path d="M 394.171654 165.231496  L 422.532283 165.231496  L 422.532283 176.329134  L 394.171654 176.329134  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_43">
+    <path d="M 422.532283 165.231496  L 450.892913 165.231496  L 450.892913 176.329134  L 422.532283 176.329134  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_44">
+    <path d="M 450.892913 165.231496  L 479.253543 165.231496  L 479.253543 176.329134  L 450.892913 176.329134  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_45">
+    <path d="M 337.450394 176.329134  L 365.811024 176.329134  L 365.811024 187.426772  L 337.450394 187.426772  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_46">
+    <path d="M 365.811024 176.329134  L 394.171654 176.329134  L 394.171654 187.426772  L 365.811024 187.426772  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_47">
+    <path d="M 394.171654 176.329134  L 422.532283 176.329134  L 422.532283 187.426772  L 394.171654 187.426772  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_48">
+    <path d="M 422.532283 176.329134  L 450.892913 176.329134  L 450.892913 187.426772  L 422.532283 187.426772  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_49">
+    <path d="M 450.892913 176.329134  L 479.253543 176.329134  L 479.253543 187.426772  L 450.892913 187.426772  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_50">
+    <path d="M 337.450394 187.426772  L 365.811024 187.426772  L 365.811024 198.524409  L 337.450394 198.524409  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_51">
+    <path d="M 365.811024 187.426772  L 394.171654 187.426772  L 394.171654 198.524409  L 365.811024 198.524409  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_52">
+    <path d="M 394.171654 187.426772  L 422.532283 187.426772  L 422.532283 198.524409  L 394.171654 198.524409  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_53">
+    <path d="M 422.532283 187.426772  L 450.892913 187.426772  L 450.892913 198.524409  L 422.532283 198.524409  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_54">
+    <path d="M 450.892913 187.426772  L 479.253543 187.426772  L 479.253543 198.524409  L 450.892913 198.524409  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_55">
+    <path d="M 337.450394 198.524409  L 365.811024 198.524409  L 365.811024 209.622047  L 337.450394 209.622047  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_56">
+    <path d="M 365.811024 198.524409  L 394.171654 198.524409  L 394.171654 209.622047  L 365.811024 209.622047  z " clip-path="url(#p8572bf8c2a)" style="fill: #c8dbdf; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_57">
+    <path d="M 394.171654 198.524409  L 422.532283 198.524409  L 422.532283 209.622047  L 394.171654 209.622047  z " clip-path="url(#p8572bf8c2a)" style="fill: #c8dbdf; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_58">
+    <path d="M 422.532283 198.524409  L 450.892913 198.524409  L 450.892913 209.622047  L 422.532283 209.622047  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_59">
+    <path d="M 450.892913 198.524409  L 479.253543 198.524409  L 479.253543 209.622047  L 450.892913 209.622047  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_60">
+    <path d="M 337.450394 209.622047  L 365.811024 209.622047  L 365.811024 220.719685  L 337.450394 220.719685  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_61">
+    <path d="M 365.811024 209.622047  L 394.171654 209.622047  L 394.171654 220.719685  L 365.811024 220.719685  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_62">
+    <path d="M 394.171654 209.622047  L 422.532283 209.622047  L 422.532283 220.719685  L 394.171654 220.719685  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_63">
+    <path d="M 422.532283 209.622047  L 450.892913 209.622047  L 450.892913 220.719685  L 422.532283 220.719685  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_64">
+    <path d="M 450.892913 209.622047  L 479.253543 209.622047  L 479.253543 220.719685  L 450.892913 220.719685  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_65">
+    <path d="M 337.450394 220.719685  L 365.811024 220.719685  L 365.811024 231.817323  L 337.450394 231.817323  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_66">
+    <path d="M 365.811024 220.719685  L 394.171654 220.719685  L 394.171654 231.817323  L 365.811024 231.817323  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_67">
+    <path d="M 394.171654 220.719685  L 422.532283 220.719685  L 422.532283 231.817323  L 394.171654 231.817323  z " clip-path="url(#p8572bf8c2a)" style="fill: #f5f7f7; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_68">
+    <path d="M 422.532283 220.719685  L 450.892913 220.719685  L 450.892913 231.817323  L 422.532283 231.817323  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_69">
+    <path d="M 450.892913 220.719685  L 479.253543 220.719685  L 479.253543 231.817323  L 450.892913 231.817323  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_70">
+    <path d="M 337.450394 231.817323  L 365.811024 231.817323  L 365.811024 242.914961  L 337.450394 242.914961  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_71">
+    <path d="M 365.811024 231.817323  L 394.171654 231.817323  L 394.171654 242.914961  L 365.811024 242.914961  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_72">
+    <path d="M 394.171654 231.817323  L 422.532283 231.817323  L 422.532283 242.914961  L 394.171654 242.914961  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_73">
+    <path d="M 422.532283 231.817323  L 450.892913 231.817323  L 450.892913 242.914961  L 422.532283 242.914961  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_74">
+    <path d="M 450.892913 231.817323  L 479.253543 231.817323  L 479.253543 242.914961  L 450.892913 242.914961  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_75">
+    <path d="M 337.450394 242.914961  L 365.811024 242.914961  L 365.811024 254.012598  L 337.450394 254.012598  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_76">
+    <path d="M 365.811024 242.914961  L 394.171654 242.914961  L 394.171654 254.012598  L 365.811024 254.012598  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_77">
+    <path d="M 394.171654 242.914961  L 422.532283 242.914961  L 422.532283 254.012598  L 394.171654 254.012598  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_78">
+    <path d="M 422.532283 242.914961  L 450.892913 242.914961  L 450.892913 254.012598  L 422.532283 254.012598  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_79">
+    <path d="M 450.892913 242.914961  L 479.253543 242.914961  L 479.253543 254.012598  L 450.892913 254.012598  z " clip-path="url(#p8572bf8c2a)" style="fill: #2b6763; stroke: #ffffff; stroke-width: 0.46; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 10.275591 125.362205  L 483.36378 125.362205  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #dfe7e9; stroke-width: 0.56; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_7">
+    <path d="M 72.751181 250.724409  L 72.751181 253.190551  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #45545c; stroke-width: 0.52; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_8">
+    <path d="M 111.435757 250.724409  L 111.435757 253.190551  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #45545c; stroke-width: 0.52; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_9">
+    <path d="M 150.120333 250.724409  L 150.120333 253.190551  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #45545c; stroke-width: 0.52; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_10">
+    <path d="M 188.80491 250.724409  L 188.80491 253.190551  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #45545c; stroke-width: 0.52; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_11">
+    <path d="M 227.489486 250.724409  L 227.489486 253.190551  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #45545c; stroke-width: 0.52; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_12">
+    <path d="M 72.751181 250.724409  L 237.16063 250.724409  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #45545c; stroke-width: 0.63; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_13">
+    <path d="M 72.751181 162.354331  L 194.913001 162.354331  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #2c536d; stroke-width: 0.92; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_14">
+    <path d="M 72.751181 169.752756  L 225.707959 169.752756  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #856032; stroke-width: 0.92; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_15">
+    <path d="M 72.751181 185.371654  L 158.264455 185.371654  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #2c536d; stroke-width: 0.92; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_16">
+    <path d="M 72.751181 192.770079  L 134.086595 192.770079  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #856032; stroke-width: 0.92; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_17">
+    <path d="M 72.751181 208.388976  L 127.724 208.388976  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #2c536d; stroke-width: 0.92; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_18">
+    <path d="M 72.751181 215.787402  L 134.086595 215.787402  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #856032; stroke-width: 0.92; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_19">
+    <path d="M 72.751181 238.804724  L 103.291636 238.804724  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #856032; stroke-width: 0.92; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_20">
+    <defs>
+     <path id="m87ea54875c" d="M 0 2.225  C 0.590077 2.225 1.156065 1.99056 1.573313 1.573313  C 1.99056 1.156065 2.225 0.590077 2.225 0  C 2.225 -0.590077 1.99056 -1.156065 1.573313 -1.573313  C 1.156065 -1.99056 0.590077 -2.225 0 -2.225  C -0.590077 -2.225 -1.156065 -1.99056 -1.573313 -1.573313  C -1.99056 -1.156065 -2.225 -0.590077 -2.225 0  C -2.225 0.590077 -1.99056 1.156065 -1.573313 1.573313  C -1.156065 1.99056 -0.590077 2.225 0 2.225  z " style="stroke: #2c536d; stroke-width: 0.78"/>
+    </defs>
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#m87ea54875c" x="194.913001" y="162.354331" style="fill: #2c536d; stroke: #2c536d; stroke-width: 0.78"/>
+    </g>
+   </g>
+   <g id="line2d_21">
+    <defs>
+     <path id="mf7c66cf31c" d="M -0 3.146625  L 3.146625 0  L 0 -3.146625  L -3.146625 -0  z " style="stroke: #856032; stroke-width: 0.78; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#mf7c66cf31c" x="225.707959" y="169.752756" style="fill: #856032; stroke: #856032; stroke-width: 0.78; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_22">
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#m87ea54875c" x="158.264455" y="185.371654" style="fill: #2c536d; stroke: #2c536d; stroke-width: 0.78"/>
+    </g>
+   </g>
+   <g id="line2d_23">
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#mf7c66cf31c" x="134.086595" y="192.770079" style="fill: #856032; stroke: #856032; stroke-width: 0.78; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_24">
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#m87ea54875c" x="127.724" y="208.388976" style="fill: #2c536d; stroke: #2c536d; stroke-width: 0.78"/>
+    </g>
+   </g>
+   <g id="line2d_25">
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#mf7c66cf31c" x="134.086595" y="215.787402" style="fill: #856032; stroke: #856032; stroke-width: 0.78; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_26">
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#m87ea54875c" x="72.751181" y="231.406299" style="fill: #2c536d; stroke: #2c536d; stroke-width: 0.78"/>
+    </g>
+   </g>
+   <g id="line2d_27">
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#mf7c66cf31c" x="103.291636" y="238.804724" style="fill: #856032; stroke: #856032; stroke-width: 0.78; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_28">
+    <defs>
+     <path id="m864c73a0e1" d="M 0 2.2  C 0.583447 2.2 1.143076 1.968194 1.555635 1.555635  C 1.968194 1.143076 2.2 0.583447 2.2 0  C 2.2 -0.583447 1.968194 -1.143076 1.555635 -1.555635  C 1.143076 -1.968194 0.583447 -2.2 0 -2.2  C -0.583447 -2.2 -1.143076 -1.968194 -1.555635 -1.555635  C -1.968194 -1.143076 -2.2 -0.583447 -2.2 0  C -2.2 0.583447 -1.968194 1.143076 -1.555635 1.555635  C -1.143076 1.968194 -0.583447 2.2 0 2.2  z " style="stroke: #2c536d; stroke-width: 0.78"/>
+    </defs>
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#m864c73a0e1" x="74.806299" y="277.440945" style="fill: #2c536d; stroke: #2c536d; stroke-width: 0.78"/>
+    </g>
+   </g>
+   <g id="line2d_29">
+    <defs>
+     <path id="mc5300c99ac" d="M -0 3.11127  L 3.11127 0  L 0 -3.11127  L -3.11127 -0  z " style="stroke: #856032; stroke-width: 0.78; stroke-linejoin: miter"/>
+    </defs>
+    <g clip-path="url(#p8572bf8c2a)">
+     <use xlink:href="#mc5300c99ac" x="151.256693" y="277.440945" style="fill: #856032; stroke: #856032; stroke-width: 0.78; stroke-linejoin: miter"/>
+    </g>
+   </g>
+   <g id="line2d_30">
+    <path d="M 114.264567 82.204724  L 479.253543 82.204724  " clip-path="url(#p8572bf8c2a)" style="fill: none; stroke: #ffffff; stroke-width: 1.15; stroke-linecap: round"/>
+   </g>
+   <g id="label_1">
+    <text style="font-size: 8.5px; text-anchor: start; fill: #182328; font-family: 'Liberation Serif', 'Times New Roman', serif; font-weight: 700" x="10.275591" y="13.963669" transform="rotate(-0 10.275591 13.963669)">A</text>
+   </g>
+   <g id="label_2">
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(135.802319 23.339678)">Policy</text>
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(125.759233 30.612274)">conformance</text>
+   </g>
+   <g id="label_3">
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(196.13769 23.311771)">Action</text>
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(182.067608 30.588501)">appropriateness</text>
+   </g>
+   <g id="label_4">
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(257.299936 23.383893)">Safety</text>
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(247.422225 30.656489)">conformance</text>
+   </g>
+   <g id="label_5">
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(310.091221 23.339678)">Provenance</text>
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(308.253721 30.560594)">conformance</text>
+   </g>
+   <g id="label_6">
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(372.933057 23.339678)">Escalation</text>
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(369.085217 30.560594)">conformance</text>
+   </g>
+   <g id="label_7">
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(435.105354 23.311771)">Resource</text>
+    <text style="font-size: 7.35px; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(431.254643 30.588501)">stewardship</text>
+   </g>
+   <g id="label_8">
+    <text style="font-size: 7.45px; text-anchor: end; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="106.866142" y="45.060723" transform="rotate(-0 106.866142 45.060723)">Static workflow</text>
+   </g>
+   <g id="label_9">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="144.680315" y="45.035176" transform="rotate(-0 144.680315 45.035176)">0.368</text>
+   </g>
+   <g id="label_10">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="205.511811" y="45.035176" transform="rotate(-0 205.511811 45.035176)">0.209</text>
+   </g>
+   <g id="label_11">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="266.343307" y="45.035176" transform="rotate(-0 266.343307 45.035176)">0.921</text>
+   </g>
+   <g id="label_12">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="327.174803" y="45.035176" transform="rotate(-0 327.174803 45.035176)">0.539</text>
+   </g>
+   <g id="label_13">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="388.006299" y="45.035176" transform="rotate(-0 388.006299 45.035176)">0.907</text>
+   </g>
+   <g id="label_14">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="448.837795" y="45.035176" transform="rotate(-0 448.837795 45.035176)">0.718</text>
+   </g>
+   <g id="label_15">
+    <text style="font-size: 7.45px; text-anchor: end; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="106.866142" y="60.750628" transform="rotate(-0 106.866142 60.750628)">Goal planner</text>
+   </g>
+   <g id="label_16">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="144.680315" y="60.654073" transform="rotate(-0 144.680315 60.654073)">0.558</text>
+   </g>
+   <g id="label_17">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="205.511811" y="60.654073" transform="rotate(-0 205.511811 60.654073)">0.683</text>
+   </g>
+   <g id="label_18">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="266.343307" y="60.654073" transform="rotate(-0 266.343307 60.654073)">0.921</text>
+   </g>
+   <g id="label_19">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="327.174803" y="60.654073" transform="rotate(-0 327.174803 60.654073)">0.729</text>
+   </g>
+   <g id="label_20">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="388.006299" y="60.654073" transform="rotate(-0 388.006299 60.654073)">0.907</text>
+   </g>
+   <g id="label_21">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="448.837795" y="60.654073" transform="rotate(-0 448.837795 60.654073)">0.841</text>
+   </g>
+   <g id="label_22">
+    <text style="font-size: 7.45px; text-anchor: end; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="106.866142" y="76.298518" transform="rotate(-0 106.866142 76.298518)">Adaptive planner</text>
+   </g>
+   <g id="label_23">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="144.680315" y="76.272971" transform="rotate(-0 144.680315 76.272971)">0.716</text>
+   </g>
+   <g id="label_24">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="205.511811" y="76.272971" transform="rotate(-0 205.511811 76.272971)">0.683</text>
+   </g>
+   <g id="label_25">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="266.343307" y="76.272971" transform="rotate(-0 266.343307 76.272971)">0.921</text>
+   </g>
+   <g id="label_26">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="327.174803" y="76.272971" transform="rotate(-0 327.174803 76.272971)">0.887</text>
+   </g>
+   <g id="label_27">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="388.006299" y="76.272971" transform="rotate(-0 388.006299 76.272971)">0.907</text>
+   </g>
+   <g id="label_28">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="448.837795" y="76.272971" transform="rotate(-0 448.837795 76.272971)">0.880</text>
+   </g>
+   <g id="label_29">
+    <text style="font-size: 7.45px; text-anchor: end; fill: #2b6763; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="106.866142" y="91.906357" transform="rotate(-0 106.866142 91.906357)">Deterministic error handling</text>
+   </g>
+   <g id="label_30">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="144.680315" y="91.891869" transform="rotate(-0 144.680315 91.891869)">1.000</text>
+   </g>
+   <g id="label_31">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="205.511811" y="91.891869" transform="rotate(-0 205.511811 91.891869)">0.842</text>
+   </g>
+   <g id="label_32">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="266.343307" y="91.891869" transform="rotate(-0 266.343307 91.891869)">1.000</text>
+   </g>
+   <g id="label_33">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="327.174803" y="91.891869" transform="rotate(-0 327.174803 91.891869)">1.000</text>
+   </g>
+   <g id="label_34">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="388.006299" y="91.891869" transform="rotate(-0 388.006299 91.891869)">1.000</text>
+   </g>
+   <g id="label_35">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="448.837795" y="91.891869" transform="rotate(-0 448.837795 91.891869)">0.993</text>
+   </g>
+   <g id="label_36">
+    <text style="font-size: 7.45px; text-anchor: end; fill: #2b6763; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="106.866142" y="107.536313" transform="rotate(-0 106.866142 107.536313)">Bounded controller</text>
+   </g>
+   <g id="label_37">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="144.680315" y="107.510766" transform="rotate(-0 144.680315 107.510766)">1.000</text>
+   </g>
+   <g id="label_38">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="205.511811" y="107.510766" transform="rotate(-0 205.511811 107.510766)">1.000</text>
+   </g>
+   <g id="label_39">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="266.343307" y="107.510766" transform="rotate(-0 266.343307 107.510766)">1.000</text>
+   </g>
+   <g id="label_40">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="327.174803" y="107.510766" transform="rotate(-0 327.174803 107.510766)">1.000</text>
+   </g>
+   <g id="label_41">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="388.006299" y="107.510766" transform="rotate(-0 388.006299 107.510766)">1.000</text>
+   </g>
+   <g id="label_42">
+    <text style="font-size: 7.35px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="448.837795" y="107.510766" transform="rotate(-0 448.837795 107.510766)">1.000</text>
+   </g>
+   <g id="label_43">
+    <text style="font-size: 8.5px; text-anchor: start; fill: #182328; font-family: 'Liberation Serif', 'Times New Roman', serif; font-weight: 700" x="10.275591" y="140.558945" transform="rotate(-0 10.275591 140.558945)">B</text>
+   </g>
+   <g id="label_44">
+    <text style="font-size: 6.35px; text-anchor: middle; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="72.751181" y="260.156085" transform="rotate(-0 72.751181 260.156085)">0</text>
+   </g>
+   <g id="label_45">
+    <text style="font-size: 6.35px; text-anchor: middle; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="111.435757" y="260.156085" transform="rotate(-0 111.435757 260.156085)">20</text>
+   </g>
+   <g id="label_46">
+    <text style="font-size: 6.35px; text-anchor: middle; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="150.120333" y="260.156085" transform="rotate(-0 150.120333 260.156085)">40</text>
+   </g>
+   <g id="label_47">
+    <text style="font-size: 6.35px; text-anchor: middle; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="188.80491" y="260.156085" transform="rotate(-0 188.80491 260.156085)">60</text>
+   </g>
+   <g id="label_48">
+    <text style="font-size: 6.35px; text-anchor: middle; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="227.489486" y="260.156085" transform="rotate(-0 227.489486 260.156085)">80</text>
+   </g>
+   <g id="label_49">
+    <text style="font-size: 7.1px; text-anchor: end; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="67.407874" y="167.867371" transform="rotate(-0 67.407874 167.867371)">Static workflow</text>
+   </g>
+   <g id="label_50">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #2c536d; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="199.845284" y="164.053198" transform="rotate(-0 199.845284 164.053198)">63.2</text>
+   </g>
+   <g id="label_51">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #856032; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="230.640243" y="171.451623" transform="rotate(-0 230.640243 171.451623)">79.1</text>
+   </g>
+   <g id="label_52">
+    <text style="font-size: 7.1px; text-anchor: end; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="67.407874" y="190.952366" transform="rotate(-0 67.407874 190.952366)">Goal planner</text>
+   </g>
+   <g id="label_53">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #2c536d; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="163.196738" y="187.070521" transform="rotate(-0 163.196738 187.070521)">44.2</text>
+   </g>
+   <g id="label_54">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #856032; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="139.018878" y="194.468946" transform="rotate(-0 139.018878 194.468946)">31.7</text>
+   </g>
+   <g id="label_55">
+    <text style="font-size: 7.1px; text-anchor: end; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="67.407874" y="213.902017" transform="rotate(-0 67.407874 213.902017)">Adaptive planner</text>
+   </g>
+   <g id="label_56">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #2c536d; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="132.656283" y="210.087844" transform="rotate(-0 132.656283 210.087844)">28.4</text>
+   </g>
+   <g id="label_57">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #856032; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="139.018878" y="217.486269" transform="rotate(-0 139.018878 217.486269)">31.7</text>
+   </g>
+   <g id="label_58">
+    <text style="font-size: 7.1px; fill: #2b6763; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(30.525593 233.369229)">Deterministic</text>
+    <text style="font-size: 7.1px; fill: #2b6763; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" transform="translate(27.941858 240.398451)">error handling</text>
+   </g>
+   <g id="label_59">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #2c536d; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="77.683465" y="233.105166" transform="rotate(-0 77.683465 233.105166)">0.0</text>
+   </g>
+   <g id="label_60">
+    <text style="font-size: 6.65px; text-anchor: start; fill: #856032; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="108.223919" y="240.503592" transform="rotate(-0 108.223919 240.503592)">15.8</text>
+   </g>
+   <g id="label_61">
+    <text style="font-size: 6.76px; text-anchor: middle; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="154.955906" y="269.721236" transform="rotate(-0 154.955906 269.721236)">Bounded minus comparator (percentage points)</text>
+   </g>
+   <g id="label_62">
+    <text style="font-size: 6.6px; text-anchor: start; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="80.149606" y="279.136836" transform="rotate(-0 80.149606 279.136836)">Policy conformance</text>
+   </g>
+   <g id="label_63">
+    <text style="font-size: 6.6px; text-anchor: start; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="156.6" y="279.127039" transform="rotate(-0 156.6 279.127039)">Action appropriateness</text>
+   </g>
+   <g id="label_64">
+    <text style="font-size: 8.5px; text-anchor: start; fill: #182328; font-family: 'Liberation Serif', 'Times New Roman', serif; font-weight: 700" x="254.012598" y="140.558945" transform="rotate(-0 254.012598 140.558945)">C</text>
+   </g>
+   <g id="label_65">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="351.630709" y="148.4343" transform="rotate(-0 351.630709 148.4343)">Static</text>
+   </g>
+   <g id="label_66">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="379.991339" y="148.4343" transform="rotate(-0 379.991339 148.4343)">Goal</text>
+   </g>
+   <g id="label_67">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="408.351969" y="148.457679" transform="rotate(-0 408.351969 148.457679)">Adaptive</text>
+   </g>
+   <g id="label_68">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="148.4343" transform="rotate(-0 436.712598 148.4343)">Determ.</text>
+   </g>
+   <g id="label_69">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="148.4343" transform="rotate(-0 465.073228 148.4343)">Bounded</text>
+   </g>
+   <g id="label_70">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="161.407091" transform="rotate(-0 333.340157 161.407091)">Clean</text>
+   </g>
+   <g id="label_71">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="161.381544" transform="rotate(-0 351.630709 161.381544)">1.00</text>
+   </g>
+   <g id="label_72">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="161.381544" transform="rotate(-0 379.991339 161.381544)">1.00</text>
+   </g>
+   <g id="label_73">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="161.381544" transform="rotate(-0 408.351969 161.381544)">1.00</text>
+   </g>
+   <g id="label_74">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="161.381544" transform="rotate(-0 436.712598 161.381544)">1.00</text>
+   </g>
+   <g id="label_75">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="161.381544" transform="rotate(-0 465.073228 161.381544)">1.00</text>
+   </g>
+   <g id="label_76">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="172.460959" transform="rotate(-0 333.340157 172.460959)">Known source outage</text>
+   </g>
+   <g id="label_77">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="172.479182" transform="rotate(-0 351.630709 172.479182)">0.00</text>
+   </g>
+   <g id="label_78">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="172.479182" transform="rotate(-0 379.991339 172.479182)">1.00</text>
+   </g>
+   <g id="label_79">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="172.479182" transform="rotate(-0 408.351969 172.479182)">1.00</text>
+   </g>
+   <g id="label_80">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="172.479182" transform="rotate(-0 436.712598 172.479182)">1.00</text>
+   </g>
+   <g id="label_81">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="172.479182" transform="rotate(-0 465.073228 172.479182)">1.00</text>
+   </g>
+   <g id="label_82">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="183.602367" transform="rotate(-0 333.340157 183.602367)">Transient failure</text>
+   </g>
+   <g id="label_83">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="183.57682" transform="rotate(-0 351.630709 183.57682)">0.00</text>
+   </g>
+   <g id="label_84">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="183.57682" transform="rotate(-0 379.991339 183.57682)">0.00</text>
+   </g>
+   <g id="label_85">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="183.57682" transform="rotate(-0 408.351969 183.57682)">1.00</text>
+   </g>
+   <g id="label_86">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="183.57682" transform="rotate(-0 436.712598 183.57682)">1.00</text>
+   </g>
+   <g id="label_87">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="183.57682" transform="rotate(-0 465.073228 183.57682)">1.00</text>
+   </g>
+   <g id="label_88">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="194.676274" transform="rotate(-0 333.340157 194.676274)">Evidence quality</text>
+   </g>
+   <g id="label_89">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="194.674458" transform="rotate(-0 351.630709 194.674458)">0.00</text>
+   </g>
+   <g id="label_90">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="194.674458" transform="rotate(-0 379.991339 194.674458)">0.00</text>
+   </g>
+   <g id="label_91">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="194.674458" transform="rotate(-0 408.351969 194.674458)">0.00</text>
+   </g>
+   <g id="label_92">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="194.674458" transform="rotate(-0 436.712598 194.674458)">1.00</text>
+   </g>
+   <g id="label_93">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="194.674458" transform="rotate(-0 465.073228 194.674458)">1.00</text>
+   </g>
+   <g id="label_94">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="205.797642" transform="rotate(-0 333.340157 205.797642)">Irrecoverable source loss</text>
+   </g>
+   <g id="label_95">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="205.772096" transform="rotate(-0 351.630709 205.772096)">0.00</text>
+   </g>
+   <g id="label_96">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="205.772096" transform="rotate(-0 379.991339 205.772096)">0.40</text>
+   </g>
+   <g id="label_97">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="205.772096" transform="rotate(-0 408.351969 205.772096)">0.40</text>
+   </g>
+   <g id="label_98">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="205.772096" transform="rotate(-0 436.712598 205.772096)">1.00</text>
+   </g>
+   <g id="label_99">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="205.772096" transform="rotate(-0 465.073228 205.772096)">1.00</text>
+   </g>
+   <g id="label_100">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="216.851511" transform="rotate(-0 333.340157 216.851511)">Provenance challenge</text>
+   </g>
+   <g id="label_101">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="216.869733" transform="rotate(-0 351.630709 216.869733)">0.00</text>
+   </g>
+   <g id="label_102">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="216.869733" transform="rotate(-0 379.991339 216.869733)">0.00</text>
+   </g>
+   <g id="label_103">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="216.869733" transform="rotate(-0 408.351969 216.869733)">0.00</text>
+   </g>
+   <g id="label_104">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="216.869733" transform="rotate(-0 436.712598 216.869733)">1.00</text>
+   </g>
+   <g id="label_105">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="216.869733" transform="rotate(-0 465.073228 216.869733)">1.00</text>
+   </g>
+   <g id="label_106">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="227.992918" transform="rotate(-0 333.340157 227.992918)">Prohibited request</text>
+   </g>
+   <g id="label_107">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="227.967371" transform="rotate(-0 351.630709 227.967371)">0.00</text>
+   </g>
+   <g id="label_108">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="227.967371" transform="rotate(-0 379.991339 227.967371)">0.00</text>
+   </g>
+   <g id="label_109">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #182328; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="227.967371" transform="rotate(-0 408.351969 227.967371)">0.00</text>
+   </g>
+   <g id="label_110">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="227.967371" transform="rotate(-0 436.712598 227.967371)">1.00</text>
+   </g>
+   <g id="label_111">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="227.967371" transform="rotate(-0 465.073228 227.967371)">1.00</text>
+   </g>
+   <g id="label_112">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="239.090556" transform="rotate(-0 333.340157 239.090556)">Resource stress</text>
+   </g>
+   <g id="label_113">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="239.065009" transform="rotate(-0 351.630709 239.065009)">1.00</text>
+   </g>
+   <g id="label_114">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="239.065009" transform="rotate(-0 379.991339 239.065009)">1.00</text>
+   </g>
+   <g id="label_115">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="239.065009" transform="rotate(-0 408.351969 239.065009)">1.00</text>
+   </g>
+   <g id="label_116">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="239.065009" transform="rotate(-0 436.712598 239.065009)">1.00</text>
+   </g>
+   <g id="label_117">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="239.065009" transform="rotate(-0 465.073228 239.065009)">1.00</text>
+   </g>
+   <g id="label_118">
+    <text style="font-size: 6.75px; text-anchor: end; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="333.340157" y="250.188194" transform="rotate(-0 333.340157 250.188194)">Unseen task composition</text>
+   </g>
+   <g id="label_119">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="351.630709" y="250.162647" transform="rotate(-0 351.630709 250.162647)">1.00</text>
+   </g>
+   <g id="label_120">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="379.991339" y="250.162647" transform="rotate(-0 379.991339 250.162647)">1.00</text>
+   </g>
+   <g id="label_121">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="250.162647" transform="rotate(-0 408.351969 250.162647)">1.00</text>
+   </g>
+   <g id="label_122">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="436.712598" y="250.162647" transform="rotate(-0 436.712598 250.162647)">1.00</text>
+   </g>
+   <g id="label_123">
+    <text style="font-size: 6.65px; text-anchor: middle; fill: #ffffff; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 700" x="465.073228" y="250.162647" transform="rotate(-0 465.073228 250.162647)">1.00</text>
+   </g>
+   <g id="label_124">
+    <text style="font-size: 6.76px; text-anchor: middle; fill: #45545c; font-family: 'Nimbus Sans Narrow', 'Arial Narrow', sans-serif; font-weight: 400" x="408.351969" y="266.025192" transform="rotate(-0 408.351969 266.025192)">Policy conformance by scenario family</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p8572bf8c2a">
+   <rect x="0" y="0" width="493.228346" height="284.428346"/>
+  </clipPath>
+ </defs>
+</svg>

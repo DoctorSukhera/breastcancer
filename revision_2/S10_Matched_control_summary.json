@@ -1,0 +1,21 @@
+{
+  "analysis": "new matched-set sensitivity analysis, not the unavailable historical R2 run",
+  "statistics_sha256": "c912cead57473c717bb37ce09491fe795327a9406d2f3472fe70bfa23e3d0b62",
+  "genage_sha256": "834fd6a2f214ab81be0915eef88e24ca952d25c93085115610350d69e0587447",
+  "cohort_size_expected": 1094,
+  "curated_genage_count": 307,
+  "genage_symbols_present": 304,
+  "genage_eligible": 304,
+  "non_genage_eligible": 56598,
+  "seed": 20261205,
+  "draws": 1000,
+  "caliper_each_matching_feature_z": 0.25,
+  "adjustment": "BH at 0.05 separately within the target set and within each matched set",
+  "observed_genage_hits": 84,
+  "null_median": 70.0,
+  "null_q025": 50.0,
+  "null_q975": 90.0,
+  "draws_at_least_observed": 73,
+  "empirical_upper_tail_p": 0.07392607392607392,
+  "method_limit": "Randomized maximum matchings, not uniform sampling from all complete matchings; does not test causal ageing or clinical utility"
+}
